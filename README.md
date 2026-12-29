@@ -30,6 +30,10 @@ About 6% over two years for every 10% rise in the price of the dollar.<br>
 Most of the fall in farming's share came in years when GDP was measured in a new way. Jobs show the change better.<br>
 *Exploratory data analysis (EDA). World Bank data. Python.*
 
+**[What do Ghana's regional averages hide?](https://mister-festus-nkrumah.github.io/regions/)**<br>
+In Ashanti, poverty runs from 6% in one district to 51% in another. I cleaned the census figures for all 261 districts to see what an average leaves out.<br>
+*Data cleaning and EDA. 2021 census data. Python.*
+
 **[Cleaning 899,164 messy loan records](https://mister-festus-nkrumah.github.io/loan-cleaning/)**<br>
 Los Angeles was written 28 ways, and the years before 1989 held mostly failed loans. I fixed the file, counted every change, then explored it.<br>
 *Data cleaning and EDA. US loan data. Python.*
