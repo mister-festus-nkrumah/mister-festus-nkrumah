@@ -20,7 +20,7 @@ Maize costs about 80% more in Tema than in Techiman, and about 30% more in July 
 
 **[Which small business loans will fail?](https://mister-festus-nkrumah.github.io/loans/)**<br>
 An AI model looked 93% accurate until I found the column that gave away the answer. The honest figure is 76%.<br>
-*Machine learning and fairness test. 407,779 real US loans. Python.*
+*Machine learning and fairness test. 407,779 real US loans. Python.* [Open the dashboard](https://mister-festus-nkrumah.github.io/loans/dashboard/)
 
 **[When the cedi falls, how much do prices rise?](https://mister-festus-nkrumah.github.io/cedi-and-prices/)**<br>
 About 6% over two years for every 10% rise in the price of the dollar.<br>
