@@ -6,21 +6,29 @@ I'm an economics student in Kumasi, Ghana. I use data to answer questions about 
 
 ## Projects
 
-**[When the cedi falls, how much do prices rise?](https://mister-festus-nkrumah.github.io/cedi-and-prices/)**<br>
-About 6% over two years for every 10% rise in the price of the dollar.<br>
-*Econometrics. World Bank data. Python.*
+**[What did oil do for Ghana, and what now?](https://mister-festus-nkrumah.github.io/oil/)**<br>
+Production has almost halved since 2019, and about 13% of the US$12 billion earned is still saved.<br>
+*Regression and synthetic control. GNPC and PIAC data. Python.* [Open the dashboard](https://mister-festus-nkrumah.github.io/oil/dashboard/)
 
 **[Ghana's economy in one dashboard](https://mister-festus-nkrumah.github.io/ghana-dashboard/)**<br>
 Growth, prices, trade and living standards, 1990 to 2025, with a choice of period.<br>
 *Interactive dashboard. World Bank data.*
 
-**How Ghana moved away from farming**<br>
-Farming fell from 45% to 21% of the economy between 1990 and 2024.<br>
-*Exploring data. World Bank data. Excel.*
+**[What happens to food prices across Ghana's markets?](https://mister-festus-nkrumah.github.io/food-prices/)**<br>
+Maize costs about 80% more in Tema than in Techiman, and about 30% more in July than in October.<br>
+*SQL database. 39,038 World Food Programme prices.* [Open the dashboard](https://mister-festus-nkrumah.github.io/food-prices/dashboard/)
 
-**Which small business loans will fail?**<br>
-A simple approval rule cut failed loans from 10.7% to 6.8%.<br>
-*Prediction. Simulated practice data. Excel and Python.*
+**[Which small business loans will fail?](https://mister-festus-nkrumah.github.io/loans/)**<br>
+An AI model looked 93% accurate until I found the column that gave away the answer. The honest figure is 76%.<br>
+*Machine learning and fairness test. 407,779 real US loans. Python.*
+
+**[When the cedi falls, how much do prices rise?](https://mister-festus-nkrumah.github.io/cedi-and-prices/)**<br>
+About 6% over two years for every 10% rise in the price of the dollar.<br>
+*Econometrics. World Bank data. Python.*
+
+**[How much did Ghana really move away from farming?](https://mister-festus-nkrumah.github.io/farming/)**<br>
+Most of the fall in farming's share came in years when GDP was measured in a new way. Jobs show the change better.<br>
+*Exploring data. World Bank data. Python.*
 
 ## What I've founded
 
