@@ -25,7 +25,7 @@ A simple approval rule cut failed loans from 10.7% to 6.8%.<br>
 ## What I've founded
 
 **[Theraklick](https://theraklick.org)**<br>
-A listening service for students in Ghana. My Millennium Fellowship project.
+A listening service for students in Ghana.
 
 **[Stittch](https://stittch.com)**<br>
 An app where students study together and find opportunities.
