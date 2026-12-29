@@ -1,16 +1,39 @@
-## Hi there 👋
+# Festus Nkrumah
 
-<!--
-**mister-festus-nkrumah/mister-festus-nkrumah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an economics student in Kumasi, Ghana. I use data to answer questions about Ghana's economy and its businesses. I also create digital platforms for students, including Theraklick and Stittch.
 
-Here are some ideas to get you started:
+**[See my portfolio](https://mister-festus-nkrumah.github.io/)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+**[When the cedi falls, how much do prices rise?](https://mister-festus-nkrumah.github.io/cedi-and-prices/)**<br>
+About 6% over two years for every 10% rise in the price of the dollar.<br>
+*Econometrics. World Bank data. Python.*
+
+**[Ghana's economy in one dashboard](https://mister-festus-nkrumah.github.io/ghana-dashboard/)**<br>
+Growth, prices, trade and living standards, 1990 to 2025, with a choice of period.<br>
+*Interactive dashboard. World Bank data.*
+
+**How Ghana moved away from farming**<br>
+Farming fell from 45% to 21% of the economy between 1990 and 2024.<br>
+*Exploring data. World Bank data. Excel.*
+
+**Which small business loans will fail?**<br>
+A simple approval rule cut failed loans from 10.7% to 6.8%.<br>
+*Prediction. Simulated practice data. Excel and Python.*
+
+## Platforms I've created
+
+**[Theraklick](https://theraklick.org)**<br>
+A listening service for students in Ghana. My Millennium Fellowship project.
+
+**[Stittch](https://stittch.com)**<br>
+An app where students study together and find opportunities.
+
+## Tools
+
+Excel for cleaning, analysis and charts. Learning Python, SQL and Power BI.
+
+## Contact
+
+[0festusnkrumah@gmail.com](mailto:0festusnkrumah@gmail.com)
