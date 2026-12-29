@@ -46,10 +46,7 @@ Cleaned educational data in Python, built automated dashboards in R, and ran sta
 ## Certificates
 
 - Google Data Analytics Professional Certificate
-- IBM Python for Data Science, AI and Development
-- IBM Data Analysis with R
-- IBM SQL for Data Science
-- IBM Data Visualization with Python
+- IBM Data Science Professional Certificate
 - KNUST Fundamentals of Responsible Artificial Intelligence for All
 
 ## Tools
