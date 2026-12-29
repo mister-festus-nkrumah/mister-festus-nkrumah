@@ -1,6 +1,6 @@
 # Festus Nkrumah
 
-I'm an economics student in Kumasi, Ghana. I use data to answer questions about Ghana's economy and its businesses. I also founded Theraklick, a listening service for students, and co-founded Stittch, an app for studying together.
+I'm an economics student in Kumasi, Ghana. I use data to answer questions about Ghana's economy and its businesses. I also founded Theraklick, a student mental health initiative, and co-founded Stittch, an app for studying together.
 
 **[See my portfolio](https://mister-festus-nkrumah.github.io/)**
 
@@ -33,7 +33,7 @@ Most of the fall in farming's share came in years when GDP was measured in a new
 ## What I've founded
 
 **[Theraklick](https://theraklick.org)**<br>
-A listening service for students in Ghana.
+A student mental health initiative for schools across Ghana, with check-ins, counselors and awareness campaigns.
 
 **[Stittch](https://stittch.com)**<br>
 An app where students study together and find opportunities.
