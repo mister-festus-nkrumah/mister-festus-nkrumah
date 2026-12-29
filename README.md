@@ -1,6 +1,6 @@
 # Festus Nkrumah
 
-I'm an economics student in Kumasi, Ghana. I use data to answer questions about Ghana's economy and its businesses. I also create digital platforms for students, including Theraklick and Stittch.
+I'm an economics student in Kumasi, Ghana. I use data to answer questions about Ghana's economy and its businesses. I also founded Theraklick, a listening service for students, and co-founded Stittch, an app for studying together.
 
 **[See my portfolio](https://mister-festus-nkrumah.github.io/)**
 
@@ -22,7 +22,7 @@ Farming fell from 45% to 21% of the economy between 1990 and 2024.<br>
 A simple approval rule cut failed loans from 10.7% to 6.8%.<br>
 *Prediction. Simulated practice data. Excel and Python.*
 
-## Platforms I've created
+## What I've founded
 
 **[Theraklick](https://theraklick.org)**<br>
 A listening service for students in Ghana. My Millennium Fellowship project.
