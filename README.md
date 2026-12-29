@@ -30,9 +30,22 @@ A listening service for students in Ghana. My Millennium Fellowship project.
 **[Stittch](https://stittch.com)**<br>
 An app where students study together and find opportunities.
 
+## Experience
+
+**Data Analyst Intern, Smartix Education** (Sep to Nov 2025)<br>
+Cleaned educational data in Python, built automated dashboards in R, and ran statistical analysis to help improve the curriculum.
+
+## Certificates
+
+- Google Data Analytics Professional Certificate
+- IBM Python for Data Science, AI and Development
+- IBM Data Analysis with R
+- IBM SQL for Data Science
+- IBM Data Visualization with Python
+
 ## Tools
 
-Excel for cleaning, analysis and charts. Learning Python, SQL and Power BI.
+Python, SQL, R and Excel. Learning Power BI.
 
 ## Contact
 
