@@ -36,4 +36,5 @@ Excel for cleaning, analysis and charts. Learning Python, SQL and Power BI.
 
 ## Contact
 
+[LinkedIn](https://www.linkedin.com/in/festus-nkrumah-82412930a)<br>
 [0festusnkrumah@gmail.com](mailto:0festusnkrumah@gmail.com)
