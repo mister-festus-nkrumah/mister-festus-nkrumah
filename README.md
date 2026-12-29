@@ -42,6 +42,7 @@ Cleaned educational data in Python, built automated dashboards in R, and ran sta
 - IBM Data Analysis with R
 - IBM SQL for Data Science
 - IBM Data Visualization with Python
+- Fundamentals of Responsible Artificial Intelligence for All
 
 ## Tools
 
