@@ -16,7 +16,7 @@ Growth, prices, trade and living standards, 1990 to 2025, with a choice of perio
 
 **[What happens to food prices across Ghana's markets?](https://mister-festus-nkrumah.github.io/food-prices/)**<br>
 Maize costs about 80% more in Tema than in Techiman, and about 30% more in July than in October.<br>
-*SQL database. 39,038 World Food Programme prices.* [Open the dashboard](https://mister-festus-nkrumah.github.io/food-prices/dashboard/)
+*Data cleaning and SQL. 39,038 World Food Programme prices.* [Open the dashboard](https://mister-festus-nkrumah.github.io/food-prices/dashboard/)
 
 **[Which small business loans will fail?](https://mister-festus-nkrumah.github.io/loans/)**<br>
 An AI model looked 93% accurate until I found the column that gave away the answer. The honest figure is 76%.<br>
@@ -28,7 +28,7 @@ About 6% over two years for every 10% rise in the price of the dollar.<br>
 
 **[How much did Ghana really move away from farming?](https://mister-festus-nkrumah.github.io/farming/)**<br>
 Most of the fall in farming's share came in years when GDP was measured in a new way. Jobs show the change better.<br>
-*Exploring data. World Bank data. Python.*
+*Exploratory data analysis (EDA). World Bank data. Python.*
 
 ## What I've founded
 
@@ -48,6 +48,10 @@ Cleaned educational data in Python, built automated dashboards in R, and ran sta
 - Google Data Analytics Professional Certificate
 - IBM Data Science Professional Certificate
 - KNUST Fundamentals of Responsible Artificial Intelligence for All
+
+## What I do
+
+Data cleaning, exploratory data analysis (EDA), econometrics, machine learning and dashboards.
 
 ## Tools
 
